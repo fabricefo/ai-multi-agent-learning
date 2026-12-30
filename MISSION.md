@@ -2,7 +2,7 @@
 
 ## Pourquoi
 
-Fabrice veut apprendre en construisant un dépôt GitHub public, progressif et reproductible, pour pouvoir concevoir et expliquer des systèmes multi-agents utiles à ses projets professionnels, notamment la veille technologique. Le parcours pourra ensuite servir de base à un article de blog distinct.
+Fabrice veut apprendre en construisant un dépôt GitHub public, progressif et reproductible, pour pouvoir concevoir et expliquer des systèmes multi-agents utiles à ses projets professionnels, notamment la veille technologique.
 
 ## Réussite observable
 
@@ -15,7 +15,7 @@ Fabrice veut apprendre en construisant un dépôt GitHub public, progressif et r
 
 - Dépôt public en français, exemples sobres, secrets exclus de Git.
 - Une leçon zéro introduit Python et les API ; ne pas présumer un niveau Python avancé.
-- Première livraison achevée : leçons 00 à 04. Deuxième livraison demandée : leçons 05 à 12 ; articles de blog en trois parties ultérieurement.
+- Leçons 00 à 12 : parcours progressif de Python aux systèmes multi-agents LangGraph, avec exemples et tests locaux.
 
 ## Hors périmètre actuel
 
