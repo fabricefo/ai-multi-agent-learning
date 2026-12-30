@@ -10,7 +10,12 @@
 - **Outil** : fonction que le modèle peut demander à appeler ; ne lui donner que les capacités nécessaires.
 - **Compétence** : savoir-faire/instructions spécialisés, éventuellement chargés à la demande ; différent d'un outil exécutable.
 - **Dépendance** : donnée ou service fourni au moment de lancer l'agent, remplaçable pendant les tests.
-- **Graphe** : étapes et transitions explicites ; ne signifie pas automatiquement multi-agent.
+- **Graphe** : étapes et transitions explicites ; ne signifie pas automatiquement plusieurs agents.
+- **État** : données partagées entre nœuds, modifiées par leurs retours.
+- **Réducteur** : règle de fusion de plusieurs mises à jour d'un champ, indispensable dans certains fan-out parallèles.
+- **Checkpoint** : copie de l'état d'exécution liée à un identifiant de fil ; un stockage en mémoire disparaît à l'arrêt du processus.
+- **Interruption** : pause de l'exécution ; la reprise nécessite une décision explicite et ne signifie pas accord implicite.
+- **Évaluation** : comparaison d'une sortie avec des critères déclarés ; un score structurel ne prouve pas la vérité d'une actualité.
 
 ## Choisir une construction
 

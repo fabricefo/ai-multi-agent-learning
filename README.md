@@ -2,7 +2,7 @@
 
 Un parcours progressif, en français et par la pratique, autour d'un même projet fil rouge : **un assistant de veille technologique**. On commence par Python et un agent unique ; on n'ajoute plusieurs agents et un orchestrateur que lorsque leurs responsabilités deviennent distinctes.
 
-> **État du dépôt :** premier lot réalisé : leçons 00 à 04. Les leçons 05 à 12 sont une feuille de route, pas encore des implémentations.
+> **État du dépôt :** parcours complet, leçons 00 à 12. Toutes les démonstrations sont locales et les informations de veille sont fictives.
 
 ## Parcours
 
@@ -11,16 +11,16 @@ Un parcours progressif, en français et par la pratique, autour d'un même proje
 - [02 — Sorties structurées](lesson_02_structured_output/README.md) : modèles Pydantic et validation.
 - [03 — Outils et compétence](lesson_03_tools_and_skills/README.md) : outil réellement appelé, consignes spécialisées chargées à la demande.
 - [04 — Dépendances et tests](lesson_04_dependencies_and_tests/README.md) : injection de données, doubles de test et exécution hors ligne.
-- 05 — Flux LangGraph minimal : état, nœuds, transitions.
-- 06 — Branchement et contrôle qualité : router une information de veille.
-- 07 — Agent Pydantic AI dans un nœud LangGraph : séparation des responsabilités.
-- 08 — Deux agents spécialisés : analyse et rédaction sous contrats explicites.
-- 09 — Orchestration et parallélisme : distribution, agrégation, échecs partiels.
-- 10 — État persistant, reprise et approbation humaine avant toute action externe.
-- 11 — Évaluation, traces et coûts : critères mesurables.
-- 12 — Projet final : pipeline multi-agent complet et testé.
+- [05 — Flux LangGraph minimal](lesson_05_langgraph_flow/README.md) : état, nœuds, transitions.
+- [06 — Branchement et contrôle qualité](lesson_06_routing_quality/README.md) : router une information de veille.
+- [07 — Agent Pydantic AI dans un graphe](lesson_07_pydantic_in_langgraph/README.md) : séparation des responsabilités.
+- [08 — Deux agents spécialisés](lesson_08_two_agents/README.md) : analyse et rédaction sous contrats explicites.
+- [09 — Orchestration et parallélisme](lesson_09_parallel_orchestration/README.md) : distribution, agrégation, échecs partiels.
+- [10 — Checkpoints et approbation humaine](lesson_10_persistence_human/README.md) : pause et reprise en mémoire, sans publication.
+- [11 — Évaluation, traces et coûts](lesson_11_evaluation/README.md) : critères mesurables, estimation fictive.
+- [12 — Projet final](lesson_12_final_project/README.md) : pipeline multi-agent complet et testé.
 
-Chaque leçon implémentée possède un README, un exemple Python, un test automatisé et un exercice. Lis-les dans l'ordre et modifie un exemple avant de passer au suivant. Une [version HTML courte et imprimable](lessons/0000-python-api.html) accompagne chaque leçon ; les README restent la référence pour les détails et les exercices.
+Chaque leçon possède un README, un exemple Python, un test automatisé et un exercice. Lis-les dans l'ordre et modifie un exemple avant de passer au suivant. Les leçons 00 à 04 disposent aussi d'une [version HTML courte et imprimable](lessons/0000-python-api.html) ; les README restent la référence pour les détails et les exercices.
 
 ## Démarrage
 
@@ -52,4 +52,8 @@ Les jeux de données sont fictifs. Aucune leçon n'envoie de contenu sur un blog
 
 ## Ressources
 
-Consulte [RESOURCES.md](RESOURCES.md) pour les documentations officielles. [MISSION.md](MISSION.md) précise l'objectif pédagogique et [NOTES.md](NOTES.md) les choix de conception.
+Consulte [RESOURCES.md](RESOURCES.md) pour les documentations officielles. [MISSION.md](MISSION.md) précise l'objectif pédagogique et [NOTES.md](NOTES.md) les choix de conception. Un [plan des trois articles](docs/article-series-plan.md) est prêt ; leur rédaction viendra après validation du parcours.
+
+## Licence
+
+[MIT](LICENSE).

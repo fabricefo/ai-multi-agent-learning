@@ -12,6 +12,9 @@
 - [Pydantic AI : tests](https://ai.pydantic.dev/testing-evals/overview/) — tests isolés et modèles de test ; leçon 04.
 - [LangGraph : présentation](https://docs.langchain.com/oss/python/langgraph/overview) — état, nœuds, transitions ; à partir de la leçon 05.
 - [LangGraph : persistance](https://docs.langchain.com/oss/python/langgraph/persistence) — checkpoints et reprise ; leçon 10.
+- [LangGraph : Graph API](https://docs.langchain.com/oss/python/langgraph/graph-api) — état, branchements et réducteurs ; leçons 05 à 09.
+- [LangGraph : interruptions](https://docs.langchain.com/oss/python/langgraph/interrupts) — suspendre une exécution et reprendre avec `Command` ; leçon 10.
+- [Pydantic AI : tests et évaluations](https://ai.pydantic.dev/testing-evals/overview/) — mesurer les comportements et tester hors ligne ; leçon 11.
 
 ## Sagesse (communautés)
 

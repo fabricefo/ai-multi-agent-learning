@@ -15,7 +15,7 @@ Fabrice veut apprendre en construisant un dépôt GitHub public, progressif et r
 
 - Dépôt public en français, exemples sobres, secrets exclus de Git.
 - Une leçon zéro introduit Python et les API ; ne pas présumer un niveau Python avancé.
-- Première livraison : leçons 00 à 04 ; la suite est un parcours annoncé mais non implémenté.
+- Première livraison achevée : leçons 00 à 04. Deuxième livraison demandée : leçons 05 à 12 ; articles de blog en trois parties ultérieurement.
 
 ## Hors périmètre actuel
 
