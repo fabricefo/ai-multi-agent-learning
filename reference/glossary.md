@@ -1,0 +1,25 @@
+# Référence rapide : de Python aux agents
+
+## Vocabulaire
+
+- **Fonction** : bloc Python appelé explicitement.
+- **API HTTP** : interface accessible par URL et méthode (`GET`, `POST`…), qui renvoie un statut et souvent du JSON.
+- **JSON** : format de données ; un `dict` Python n'est pas automatiquement du JSON.
+- **Modèle Pydantic** : contrat de données validé à l'exécution.
+- **Agent** : instructions + modèle + éventuels outils et type de sortie.
+- **Outil** : fonction que le modèle peut demander à appeler ; ne lui donner que les capacités nécessaires.
+- **Compétence** : savoir-faire/instructions spécialisés, éventuellement chargés à la demande ; différent d'un outil exécutable.
+- **Dépendance** : donnée ou service fourni au moment de lancer l'agent, remplaçable pendant les tests.
+- **Graphe** : étapes et transitions explicites ; ne signifie pas automatiquement multi-agent.
+
+## Choisir une construction
+
+1. Si la tâche est déterministe, commencer par une fonction Python.
+2. Si une interprétation linguistique est nécessaire, utiliser un agent à sortie structurée.
+3. Si l'agent doit consulter une donnée contrôlée, lui donner un outil limité.
+4. Si plusieurs étapes dépendent d'un état et de décisions explicites, utiliser un graphe.
+5. Si les rôles sont réellement distincts, ajouter des agents spécialisés et un contrat de passage.
+
+## Sécurité
+
+Pas de secrets dans les fichiers suivis ; données fictives dans les exemples ; aucune publication sans approbation explicite.

@@ -1,0 +1,16 @@
+[project]
+name = "ai-multi-agent-learning"
+version = "0.1.0"
+description = "Parcours progressif : de Python et Pydantic AI à l'orchestration multi-agent"
+requires-python = ">=3.11,<3.15"
+dependencies = ["pydantic-ai>=1,<2"]
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+
+[tool.pytest.ini_options]
+testpaths = ["lesson_00_python_api", "lesson_01_first_agent", "lesson_02_structured_output", "lesson_03_tools_and_skills", "lesson_04_dependencies_and_tests"]
+python_files = ["test_*.py"]
+
+[tool.uv]
+package = false
