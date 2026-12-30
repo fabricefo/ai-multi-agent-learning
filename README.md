@@ -52,7 +52,7 @@ Les jeux de données sont fictifs. Aucune leçon n'envoie de contenu sur un blog
 
 ## Ressources
 
-Consulte [RESOURCES.md](RESOURCES.md) pour les documentations officielles. [MISSION.md](MISSION.md) précise l'objectif pédagogique et [NOTES.md](NOTES.md) les choix de conception.
+Consulte [RESOURCES.md](RESOURCES.md) pour les documentations officielles.
 
 ## Licence
 
