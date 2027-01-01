@@ -24,6 +24,6 @@ Le trajet est `START → selectionner_article → rediger_fiche → END`. `State
 2. Ajoutez un titre fictif au catalogue pour `rust` et adaptez le test du thème inconnu. Que doit faire `rediger_fiche` si aucun titre n'est trouvé ?
 3. Imaginez un troisième nœud qui classe la fiche : quelles arêtes faut-il changer pour le placer avant `END` ?
 
-**Suite :** [leçon 06 — routage et contrôle qualité](../lesson_06_routing_quality/README.md).
+**Suite :** [leçon 06 — routage et contrôle qualité](../lesson_06_routing_quality/README.md). **Bonus :** [observer ce même graphe avec LangSmith](../lesson_13_langsmith_observability/README.md).
 
 **Source officielle :** [LangGraph — Graph API (état, nœuds, arêtes, START/END)](https://docs.langchain.com/oss/python/langgraph/graph-api).

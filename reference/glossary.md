@@ -16,6 +16,8 @@
 - **Checkpoint** : copie de l'état d'exécution liée à un identifiant de fil ; un stockage en mémoire disparaît à l'arrêt du processus.
 - **Interruption** : pause de l'exécution ; la reprise nécessite une décision explicite et ne signifie pas accord implicite.
 - **Évaluation** : comparaison d'une sortie avec des critères déclarés ; un score structurel ne prouve pas la vérité d'une actualité.
+- **Trace** : enregistrement d'une exécution (étapes, entrées/sorties, durée et erreurs éventuelles), distinct de la seule réponse finale.
+- **Observabilité** : moyen d'inspecter l'exécution pour comprendre son comportement ; un export distant peut contenir des données sensibles et doit être activé délibérément.
 
 ## Choisir une construction
 

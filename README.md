@@ -2,7 +2,7 @@
 
 Un parcours progressif, en français et par la pratique, autour d'un même projet fil rouge : **un assistant de veille technologique**. On commence par Python et un agent unique ; on n'ajoute plusieurs agents et un orchestrateur que lorsque leurs responsabilités deviennent distinctes.
 
-> **État du dépôt :** parcours complet, leçons 00 à 12. Toutes les démonstrations sont locales et les informations de veille sont fictives.
+> **État du dépôt :** parcours complet, leçons 00 à 12 et bonus 13. Les démonstrations utilisent des données fictives ; l'export LangSmith du bonus est désactivé par défaut et nécessite une action explicite.
 
 ## Parcours
 
@@ -19,6 +19,7 @@ Un parcours progressif, en français et par la pratique, autour d'un même proje
 - [10 — Checkpoints et approbation humaine](lesson_10_persistence_human/README.md) : pause et reprise en mémoire, sans publication.
 - [11 — Évaluation, traces et coûts](lesson_11_evaluation/README.md) : critères mesurables, estimation fictive.
 - [12 — Projet final](lesson_12_final_project/README.md) : pipeline multi-agent complet et testé.
+- [13 — Bonus observabilité LangSmith](lesson_13_langsmith_observability/README.md) : tracer volontairement le graphe de la leçon 05.
 
 Chaque leçon possède un README, un exemple Python, un test automatisé et un exercice. Lis-les dans l'ordre et modifie un exemple avant de passer au suivant. Les leçons 00 à 04 disposent aussi d'une [version HTML courte et imprimable](lessons/0000-python-api.html) ; les README restent la référence pour les détails et les exercices.
 
@@ -48,7 +49,7 @@ Exécuter un exemple : les commandes exactes sont indiquées dans le README de c
 - **Compétence** (*skill*) : instructions et ressources propres à une tâche. Dans la leçon 03, il s'agit d'un mécanisme pédagogique du projet, **pas** d'une prétendue API native intégrée à Pydantic AI.
 - **Graphe** : orchestration explicite d'étapes et d'état ; il n'implique pas automatiquement plusieurs agents.
 
-Les jeux de données sont fictifs. Aucune leçon n'envoie de contenu sur un blog ou un service tiers.
+Les jeux de données sont fictifs. Aucune leçon n'envoie de contenu sur un blog ; seul le bonus 13 peut exporter une trace vers LangSmith si vous activez explicitement `--trace` et fournissez une clé. Les tests n'exportent aucune trace.
 
 ## Ressources
 

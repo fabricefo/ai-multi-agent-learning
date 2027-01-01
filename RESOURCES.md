@@ -15,6 +15,8 @@
 - [LangGraph : Graph API](https://docs.langchain.com/oss/python/langgraph/graph-api) — état, branchements et réducteurs ; leçons 05 à 09.
 - [LangGraph : interruptions](https://docs.langchain.com/oss/python/langgraph/interrupts) — suspendre une exécution et reprendre avec `Command` ; leçon 10.
 - [Pydantic AI : tests et évaluations](https://ai.pydantic.dev/testing-evals/overview/) — mesurer les comportements et tester hors ligne ; leçon 11.
+- [LangChain : observabilité avec LangSmith](https://docs.langchain.com/oss/python/langchain/observability) — traces d'exécution ; bonus 13.
+- [LangSmith : traçage conditionnel](https://docs.langchain.com/langsmith/conditional-tracing) — activer ou désactiver par contexte ; bonus 13.
 
 ## Sagesse (communautés)
 
