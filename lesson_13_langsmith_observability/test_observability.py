@@ -27,9 +27,16 @@ def test_contexte_inactif_par_defaut(monkeypatch):
         activations.append(enabled)
         yield
 
+    class FauxGraphe:
+        def invoke(self, etat, config):
+            return {"fiche": "fiche fictive"}
+
     monkeypatch.setenv("LANGSMITH_TRACING", "true")
     monkeypatch.setattr(observability, "tracing_context", faux_contexte)
-    assert observability.executer_veille() == "À lire : Types en Python (thème : python)."
+    # Le faux contexte ne désactive pas réellement le SDK : on remplace aussi
+    # le graphe pour qu'aucun appel réseau ne puisse partir pendant ce test.
+    monkeypatch.setattr(observability, "construire_graphe", lambda: FauxGraphe())
+    assert observability.executer_veille() == "fiche fictive"
     assert activations == [False]
 
 
